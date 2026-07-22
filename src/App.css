@@ -1,0 +1,472 @@
+/* Global background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('./assests/fit.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+}
+
+.navbar .logo a {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar .nav-links a,
+.navbar .nav-links button {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar .nav-links button:hover,
+.navbar .nav-links a:hover {
+  color: #00e676;
+}
+
+/* Centered container for login, signup, profile */
+.centered-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* full screen */
+}
+
+.form-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+  width: 350px;
+  text-align: center;
+}
+
+.form-box h2 {
+  color: #2575fc;
+  margin-bottom: 20px;
+}
+
+.form-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.form-box button {
+  width: 95%;
+  padding: 10px;
+  margin-top: 15px;
+  background: #2575fc;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.form-box button:hover {
+  background: #00e676;
+}
+
+/* Cards for dashboard/history */
+.card {
+  background: rgba(255,255,255,0.85);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  max-width: 600px;
+}
+
+/* Profile Page styling */
+.profile-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 25px;
+  background-color: rgba(255, 255, 255, 0.95);
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.profile-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* BMI Form */
+.bmi-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #b0442c;
+  font-size: 28px;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.bmi-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.bmi-form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.bmi-form input:focus {
+  border-color: #4CAF50;
+  outline: none;
+}
+
+.bmi-form button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.bmi-form button:hover {
+  background-color: #45a049;
+}
+
+/* BMI History List (consolidated) */
+.bmi-history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.bmi-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 15px;
+  padding: 18px 22px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  perspective: 1000px; /* Enable 3D perspective */
+  transform-style: preserve-3d;
+}
+
+.bmi-history-item:hover {
+  transform: translateY(-5px) rotateX(3deg) rotateY(3deg);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+.bmi-history-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.bmi-history-info strong {
+  margin-right: 5px;
+}
+
+.bmi-history-item button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.bmi-history-item button:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* ✅ Common Auth (Login & Signup) */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: url("./assests/fitness1.jpg") no-repeat center center/cover; /* your bg image */
+}
+
+.auth-box {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  width: 320px;
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.auth-box h2 {
+  margin-bottom: 20px;
+}
+
+.auth-box input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.auth-box button:hover {
+  background-color: #218838;
+}
+
+.error {
+  color: #ff6666;
+  margin-bottom: 10px;
+}
+
+.link {
+  color: #00bfff;
+  cursor: pointer;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+/* Consolidated Workout History List (for AddWorkoutPage, WorkoutHistory, etc.) */
+.workout-history-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.workout-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 15px;
+  padding: 18px 22px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+  perspective: 1000px;
+  transform-style: preserve-3d;
+  background-color: #ecf0f1; /* Default background; overridden by inline if needed */
+}
+
+.workout-history-item:hover {
+  transform: translateY(-5px) rotateX(3deg) rotateY(3deg);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.workout-history-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.workout-history-info strong { 
+  margin-right: 5px; 
+}
+
+.workout-history-item button {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.3s;
+  margin-left: 10px; /* Space between buttons */
+}
+
+.workout-history-item button:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* Show Info button specific (blue) */
+.workout-history-item button:first-of-type {
+  background-color: #3498db;
+}
+
+.workout-history-item button:first-of-type:hover {
+  background-color: #2980b9;
+}
+
+/* Add Workout Container and Form */
+.add-workout-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #f39c12;
+  margin-bottom: 25px;
+}
+
+.workout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.workout-form select,
+.workout-form input {
+  width: 180px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 2px solid #3498db;
+  font-size: 14px;
+  text-align: center;
+}
+
+.workout-form select:disabled {
+  background-color: #ecf0f1;
+  color: #7f8c8d;
+}
+
+.workout-form button {
+  padding: 8px 18px;
+  background-color: #16a085;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+.workout-form button:hover {
+  transform: scale(1.05);
+}
+
+.history-title {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #8e44ad;
+}
+
+.no-history {
+  text-align: center;
+  color: #555;
+}
+
+.add-workout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.add-workout-form input,
+.add-workout-form select {
+  width: 150px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 2px solid #3498db;
+  text-align: center;
+  font-size: 14px;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.add-workout-form input:focus,
+.add-workout-form select:focus {
+  border-color: #9b59b6;
+  transform: scale(1.05);
+  outline: none;
+}
+
+.add-workout-form button {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  background-color: #16a085;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.add-workout-form button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Statistics Graph Container */
+.statistics-graph-container {
+  margin-top: 40px;
+  border: 3px solid #1abc9c;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 0 20px rgba(26,188,156,0.4);
+  background-color: rgba(255, 255, 255, 0.95); /* Semi-transparent white for readability */
+}
+
+.chartjs-render-monitor {
+  border-radius: 10px;
+}
+
+/* General responsive adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .workout-history-item,
+  .bmi-history-item {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  
+  .add-workout-form input,
+  .add-workout-form select {
+    width: 100%;
+    max-width: 250px;
+  }
+}
